@@ -1,0 +1,5 @@
+bookingRef,passengerName,vendorName,category,serviceDate,expectedBaseAmount,expectedTaxAmount,expectedTotalAmount
+SK-984210,Sarah Jenkins,Skyline Airways,Flight,2026-08-12,1100.00,100.00,1200.00
+HYATT-7721,David Miller,Grand Hyatt Regency,Hotel,2026-08-15,850.00,102.00,952.00
+EURO-33019,Elena Rostova,EuroTrans Express Rail,Transfer,2026-08-18,240.00,24.00,264.00
+HERTZ-55102,Michael Chen,Hertz Global Mobility,Car Rental,2026-08-20,420.00,50.40,470.40
